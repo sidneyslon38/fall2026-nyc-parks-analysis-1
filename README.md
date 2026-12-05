@@ -1,4 +1,4 @@
-# Analysis of Park Cleaning and Inspection Data from 2025
+# Analysis of Park Cleanliness Data from 2026
 
 In this repository, I have merged [Daily Task cleaning records](https://data.cityofnewyork.us/City-Government/Daily-Tasks-Park-Cleaning-Records/kwte-dppd/about_data), [Parks Condition Scores](https://github.com/sidneyslon38/nyc_parks_condition_scraper), and [2020 Census data](https://www.census.gov/) with total population for each census tract, to understand if there is a correlation between cleaning and inspection results for New York City parks, and higher or lower population density near parks.
 
