@@ -26,7 +26,7 @@ When breaking the population numbers into quintiles, I noticed that the relation
 
 This analysis also showed that the Parks Department attempts to visit most parks and neighborhoods equally, despite funding shortages. The results revealed a systems-wide staff shortage, more so than inequity due to funding cuts.
 
-On a borough-wide level, the data revealed that the overall number of staff and hours spent cleaning parks are fairly low. In 2026, no park got, on average, more than 2 hours of cleaning per visit, and most recieved no more than three crew members at a time. Over half of the parks included received less than 30 minutes of cleaning per visit, on average, and about 76 parks received less than 100 visits during 2026. 
+On a borough-wide level, the data revealed that the overall number of staff and hours spent cleaning parks are fairly low. In 2026, no park got, on average, more than 2 hours of cleaning per visit, and most recieved no more than three crew members at a time. Over 500 parks included received less than 30 minutes of cleaning per visit, on average, and about 76 parks received less than 100 visits during 2026. 
 
 ## Data Considerations
 
