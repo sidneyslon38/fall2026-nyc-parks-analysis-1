@@ -30,7 +30,7 @@ On a borough-wide level, the data revealed that the overall number of staff and 
 
 ## Data Considerations
 
-Because a wide range of Parks Department properties were included, the specificity of park types grew less specific. The final analysis compared a wide range of properties of vastly differing sizes, from half-acre dog parks to 1000+ acre nature areas. Additional analyses would be required in the future, to determine if park size plays a factor in cleaning efforts and condition ratings.
+Because a wide range of Parks Department properties were included, the park types grew less specific. The final analysis compared a wide range of properties of vastly differing sizes, from half-acre dog parks to 1000+ acre nature areas. Additional analyses would be required in the future, to determine if park size plays a factor in cleaning efforts and condition ratings.
 
 Another consideration to include is the fact that Parks Department Daily Task records were filtered to only include 2026 data, but this analysis was completed before January 1, 2027. This means that the analysis only looked at about 10.5 months worth of Parks Department tasks, and could not include December. It is unlikely that an additional month would vastly change the outcomes of the analysis, but an additional analysis post-2026 would be required to determine this hypothesis.
 
